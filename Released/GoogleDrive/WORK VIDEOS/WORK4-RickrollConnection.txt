@@ -71,4 +71,40 @@ Never gonna hurt you.
 [HOMEWORK ASSIGNMENT: Construct and send a Rickroll
 This will make you less likely to click on malicious links!
 If you need help, see the video description.]
- 
+
+Rickroll Connection Meaning
+
+The singer is confused about the phenomenon of Rickrolls, specifically because they seem to the singer as very similar to the phenomenon of emails with malicious links, a phenomenon
+the singer is very familiar with. Clicking on malicious email links can have serious negative consequences, such as taking the user to a fake site to manipulate them into entering sensitive
+information such as a password, or installing software that can encrypt a user's file and demand money to unencrypt the files, possbly as a scam (ransomware). The singer knows from
+experience signs of when an email link is not what it seems. One way of determining what a link is really looking from is to hover the mouse over it in an email client to displays the 
+underlying URI (where the link goes when clicked). Another way is to look at the context information of the link, context information of the link, commonly suspicious links look less than 
+professional or do not make sense (on examination) as to what they ask the user to do. The singer has seen a lot of malicious links (made a habit of dealing with them) and believes 
+intelligent processing of them is something everyone is supposed to do.
+
+Rickrolls are not quite the same as malicious links, but they are similar that in both cases something bad can happen when clicking the link. It is true that Rickrolls are trickery and misdirection,
+but "nothing but lies" is overstatement. While an unwanted viewing of Rick Astley on the other side can produce embarassment for the target, Rickrolls are in actuality a joke. But there is a
+Rickroll connection here, where the Rickrolling memers and malicious link schemers (whatever they're motivation) have tapped into a weakness in human psychology where limitations on human impulse
+control provide a vulnerability that can be exploited
+
+Never Gonna Give You Up Meaning
+
+The singer (male indicated by "other guy" reference, as well as matching the artist) is making a romantic proposal to the target. The singer and target have known each other for a significant amount
+of time. The singer claims both parties are familiar with this phenomenon called "love". The singer believes there rules around what the requirements are for relationships involving this "love" and
+both the singer and target know about them (which is true in that social rules around romantic relationships vary in time and space). It doesn't appear the singer and the target are currently in a 
+relationship together, but the singer thinks it's obvious that the both want a romantic relationship (target's heart's been aching, and you'd have to be blind to not see the singer's desires). The
+singer claims the target is too shy to ask, perhaps playing hard-to-get as part of a game of give-and-take. The song acts as a grand romantic gesture where the singer declares he wants a full
+commitment to the relationship from the start, claiming he'll never leave the relationship (give you up, desert you, say good-bye), cheat (run around), and lie or hurt the target in the relationship.
+
+For most practical purposes, grand romantic gestures to start a relationship are usually not the optimal way to start off (the song doesn't give any indication if  the singer and target are actually compatible).
+Given what the song says, it's a reasonable judgment the singer is actually clueless about romantic relationships. But he does get something right, a full commitment to a relationship does mean making
+promises of monogamy and treating one's romantic partner with honesty and respect. But will our singer someday get to the right place? Maybe, but a snap visual judgment based on the appearance of 
+Rick Astley does not inspire confidence.
+
+Rickrolls (with assistance from Chat GPT)
+
+Why did the Rickroll phenomenon take off based on this song and not other songs? It appears the original Rickroller (an overseas 19-year-old United States soldier) picked the song circumstantially based
+on songs being listened to at the time. But the song has qualities that make it work well for this purpose. The song is instantly recognizable based on its intro, so marks know right away they've been had.
+The aesthetic of the music video is distinctly 1980's which was amusingly dated by 2007. The song is visually interesting, as Rick Astley's youthful appearance contrasts with his deep voice. The song
+itself isn't describing mischievious behavior, which contrasts with the mischievousness of the Rickroll. And the song is genuinely catchy, so it just might stick in your head even from a brief exposure.
+
