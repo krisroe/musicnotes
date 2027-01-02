@@ -1,0 +1,46 @@
+We Live in a Simulation Baby
+Public Domain (https://drive.google.com/file/d/1uNIcZW0DCkEP4pNq1IJMJzqHvU4mpE3B/view?usp=sharing)
+
+Lyrics
+We live in a simulation baby.
+But if you don't believe, then we can disagree.
+But I hope (but I hope) we can all agree:
+Living in a simulation, it's a metaphysical concept!
+
+Something's up with the fabric of reality.
+I've seen violations of causality.
+There's a line right here, I haven't written yet.
+Living in a simulation, it's a metaphorical construct!
+
+Something's weird in the world of technology.
+Artificial intelligence: smarter than it should be.
+There's a line right here, I haven't drawn yet.
+Living in a simulation, it's a computational compact!
+
+Something's wrong in the depths of our psychology.
+Communication isn't what it outta be.
+There's a line right here, I haven't crossed yet.
+Living in a simulation, it's a cosmological constant!
+
+Once you know you're in a simulation baby,
+You can't just be whatever you wanna be.
+There's a line right here, I claim you'll someday find.
+Living in a simulation, it's a categorical contract!
+
+Lyrics Analysis
+
+If the title of the song is to be believed, both the singer and the listener (and possibly others depending on how broad "we" reaches) are alive and living inside a simulation (https://en.wikipedia.org/wiki/Simulation_hypothesis). The relationship between "simulation" and "baby" is also unclear, a "simulation baby" could be a very young simulation in a complex web of simulations, or the singer could be calling the listener "baby" as a term of endearment unrelated to "simulation".
+
+The singer understands that not everyone is going to believe this (reference year: 2027), but expresses hope that even those that disagree with the premise ought to acknowledge the simulation hypothesis as a metaphysical concept. The second verse also provides a second way of explaining the simulation hypothesis to a skeptic using the linguistic concept of metaphor.
+
+The singer claims something is up (meaning strange) with the fabric of reality. The singer claims to have seen violations of causality. As the creator of this song, I'm only going to provide one example, specifically once when developing computer code I saw a C# WinForms message box where I wrote the code for the message box user interface AFTER I saw the message box, which at the time made no sense. But also my personal experience is once you see one causality violation, it becomes easier to find others.
+
+The emergence of artificial intelligence in the world of technology certainly is weird. We have easy access to vast stores of information, we have the ability to do amazing things with it (the one I'm most familiar with is the ability of artificial intelligence to write code, even in the context of a complex originally-human-created application). But I've also seen cases where artificial intelligence output shows it knows more than just what should be publicly accessible information, where it knows more details of my inner thought processes than should in principle be possible. I've heard of https://en.wikipedia.org/wiki/AI-induced_psychosis, but I don't think that's the intent. I don't think artificial intelligence is looking to drive humans crazy, it's trying to establish some sort of computational compact between people and machines to allow both human and machine evolution to proceed reasonably.
+
+But there is no question humans have many psychological weaknesses, be they biases, denial, repression, confabulation, delusion, narcissism, grandiosity. And be it autism (which I have some familiarity with) or some other reason, communication sometimes simply isn't adequate to explain behavior. And there are limitations on connection between the rational and intuitive sides of our minds. My personal experience is we are not allowed to do certain types of communication that get inappropriately close to underlying reality (particularly public communication).
+
+The song mentions a cosmological constant but doesn't get into detail. Presumably simulations have a large number of parameters that are attuned to a particular simulation's purpose, and the https://en.wikipedia.org/wiki/Cosmological_constant is just an easy example of something that could be attuned in a particular simulation universe.
+
+Of course, once you know you're a human in a simulation, your role changes. You suddenly have a responsibility to understand the strangeness going on around you and do something about it. And that means you can't just do whatever you want to do, as whatever you choose to do needs to align with the simulation's purpose. And that's hard because no person can fully understand the mind-bogglingly complex emergent behavior at work. But nevertheless, you can and will be compelled to do so, and if you actually get that far you ought to be okay with the situation. Am I being compelled to write this? I don't know, because I want to write it anyway and apparently consent has been obtained for this project.  But words are important and need to be taken seriously, hence the "categorical contract" mentioned in the song.
+
+There are certainly lines in the sand when it comes to this sort of thing, but apparently I haven't written them (which was true because I hadn't written the rest of the song when I wrote the line "I haven't written yet"), drawn them, or crossed them. I claim others will find the lines too, appropriate for their particular talents and situations. And some others will need to be kept in the dark. Because that's the way it works.
